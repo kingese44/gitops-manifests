@@ -8,4 +8,4 @@ resources:
 images:
   - name: orders-api
     newName: acrkingese44dev.azurecr.io/orders-api
-    digest: sha256:4e2d10f229bef09d434c8b00133a53a8e0c40a3acb986a3e181fd04303fb4c37
+    digest: sha256:d8540ea07b843ff57e712e03e2b649ab96d6531806d9cbc32b7399410413361f
